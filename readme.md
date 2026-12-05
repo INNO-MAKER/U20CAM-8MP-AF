@@ -169,16 +169,6 @@ USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and
 
 ---
 
-## Documents
-
-<!-- 手册转 PDF 上传到仓库后，把链接改成实际文件名，如 ./U20CAM-8MP-AF-UserManual-v1.0.pdf -->
-
-| Document | Link |
-| :--- | :--- |
-| User Manual | [User Manual](./U20CAM-8MP-AF-UserManual-v1.0.pdf) |
-
----
-
 ## Related Repositories
 
 | Resource | Link |

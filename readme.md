@@ -188,3 +188,11 @@ USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and
 | Web | [www.inno-maker.com](https://www.inno-maker.com) |
 | Sales | `sales@inno-maker.com` |
 | Support | `support@inno-maker.com` |
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/INNO-MAKER/Buy-From-Amazon"><img src="https://img.shields.io/badge/Shop%20on-Amazon-FF9900?style=for-the-badge" alt="Shop on Amazon"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.inno-maker.com"><img src="https://img.shields.io/badge/Shop%20on-INNOMAKER-FF9900?style=for-the-badge" alt="Shop on INNOMAKER"></a>
+</p>

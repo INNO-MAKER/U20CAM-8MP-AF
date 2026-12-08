@@ -1,5 +1,7 @@
 # U20CAM-8MP-AF
 
+SKU: U20CAM-8MP-AF
+
 **Product Status: Active (No EOL plan)**
 
 USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and 2688x1520 @60fps in MJPG, 73.8° diagonal field of view. Plug and play on Windows, Linux, macOS and Android.
@@ -67,7 +69,7 @@ USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and
     </tr>
     <tr>
       <td>CRA</td>
-      <td>33.9°</td>
+      <td>&lt;33.9°</td>
     </tr>
     <tr>
       <td>Lens Diameter</td>

@@ -169,6 +169,13 @@ USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and
 
 ---
 
+## Supplementary Notes and Open Issues
+
+- Known limits: None
+- Known Issues: None
+
+---
+
 ## Related Repositories
 
 | Resource | Link |

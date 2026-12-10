@@ -36,7 +36,7 @@ USB 2.0 UVC camera module with 8MP auto-focus camera, up to 3280x2464 @30fps and
     </tr>
     <tr>
       <td>Image Color</td>
-      <td>Colours</td>
+      <td>Color</td>
     </tr>
     <tr>
       <td>Shutter type</td>
